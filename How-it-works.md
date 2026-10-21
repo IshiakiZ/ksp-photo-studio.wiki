@@ -80,6 +80,21 @@ craft and, last, the floor, which is see-through by how much it reflects at each
 from where the camera is, by Schlick's approximation of Fresnel's law (a polished floor reflects little
 looking straight down and nearly everything at a glancing angle).
 
+**Blurred as a real floor blurs it (since 0.2.0).** A polished floor is never quite a mirror: each point of it
+sends back light from a small cone of directions, so its reflection of a thing is sharp where the thing
+stands on the floor and softer the higher up the thing it shows. Here the second camera's picture of the
+reflection is copied as soon as it is drawn (after its see-through things, before it is done: with the
+game's HDR a camera draws into a picture of its own, and the screen holds the last frame's finished picture
+until it is done), made smaller three times and larger again (a blur), and laid over the sharp reflection on
+a second floor: a grid of 96 by 54 cells over the picture, let down onto the floor for every picture the
+camera draws, each of its points taking the blurred picture from exactly where it is on the screen, more of it
+the further it is from the craft's foot, up to as far as the craft is tall, less of it the glossier the floor.
+(Tried in the game, 2026-10-18/19: first the copy was taken after the camera was done, and the floor showed
+the strip lights themselves, moved and stretched beside their reflections, the last frame's picture fed back
+into itself; then a floor laid out by rings round the craft, whose cells in front of a low camera were
+hundreds of pixels across. Both mended; looked at from 1.5 m up and 75 m off, the blurred lamps lie on their
+reflections, and the craft's reflection softens down its height.)
+
 ## The light
 
 The craft is lit by the studio's own lamps, for the craft alone: a key light that casts its shadows on itself,

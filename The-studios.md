@@ -1,7 +1,7 @@
 # The studios
 
 Three sets, each made the way the real thing is lit and built, and each drawn with nothing but the game's own
-shaders. All three are put up round the craft where it stands (in the editor, or in flight): the floor is laid
+shaders, and (since 0.2.0) a picture of your own and the open air. All are put up round the craft where it stands (in the editor, or in flight): the floor is laid
 at the lowest point of the craft, and the set is centred under it.
 
 ![The stock Kerbal X in each studio, each picture taken in an editor scene loaded afresh](img/studio-three.jpg)
@@ -55,7 +55,9 @@ A dark **car studio**, of the kind cars are photographed in for brochures and sh
 * A floor polished like lacquer, in which the craft is **reflected**. The reflection is the craft (and the
   room) drawn a second time, as seen from under the floor, before everything else; the floor is laid over
   it, letting more of it through at a glancing angle than looking straight down, as a real floor does
-  (Fresnel's law, in Schlick's approximation). **Showroom floor gloss** sets how much.
+  (Fresnel's law, in Schlick's approximation). **Showroom floor gloss** sets how much. Since 0.2.0 the
+  reflection is sharp where the craft stands on the floor and softer the higher up the craft (and the room)
+  it shows, as a real polished floor's is: the gloss keeps more of it sharp.
 * A large **softbox overhead** (the "light curtain" that car studios hang over a car), the strongest light,
   casting the craft's shadows on itself.
 * Two tall **strip lights** on stands behind the craft, to its left and right: they are what draws the bright
@@ -63,6 +65,54 @@ A dark **car studio**, of the kind cars are photographed in for brochures and sh
 * A ring of light in the floor round the craft, where the edge of a **turntable** would be. With
   **Turntable** on, the craft turns slowly, as on a real one (the room, the lights and the camera stay).
 * Dark walls with a softly lit band, curving down into the floor.
+
+## Your picture
+
+(Since 0.2.0.) A picture of your own behind the craft: a photograph, a sky, a landscape, a shot from the game. Put PNG or JPG
+files in `GameData/PhotoStudio/PluginData/Backdrops` (the folder is made for you the first time, or make it); **Next picture**
+on the mod's page goes from one to the next, in the order of their names, and the one chosen is kept.
+
+* The picture fills the frame, its middle kept: cut at the sides or at the top and bottom to fit the frame's shape, never
+  stretched, and it stays put as the camera goes round the craft, as a backdrop would.
+* The craft is lit as in the white studio (a large soft key, a fill, a light from above and two from behind), without the
+  white room's own light round it.
+* Its **soft shadow** lies on the floor under it as in the white studio, darkening the picture there: a picture with ground
+  at the craft's foot takes it as its own. **Shadow under the craft** sets how dark, nought for none.
+* The game's post-processing is held off, so the picture keeps its own colours.
+* With no picture in the folder yet, the backdrop is a plain grey and the page says where to put them.
+
+Tried in the game (2026-10-18, Mac): the AI Trainer in the hangar before a view of the shore east of the pad (taken in the
+game from 2.5 km): the picture filling the frame, the plane lit by the studio's lights, its soft shadow on the picture's
+grass under it.
+
+## Outdoors
+
+(Since 0.2.0.) The craft on a concrete apron under the open sky in sunshine, as aircraft and launch vehicles are photographed
+on the flight line:
+
+* **The sun**, a small strong light high to the side, warm white, casting the craft's own shadow on the ground: crisp, long or
+  short with the sun's height, falling away from it. The apron is the one thing of the sets drawn with the game's own lit
+  shader, so it takes the sun's light and the craft's shadow as the ground in the game does.
+* **The sky**, a dome from a pale haze at the horizon to blue overhead; its light comes from above, blue, and the concrete's
+  from below, grey.
+* **The apron**, slabs four metres square to the horizon, a light warm grey with a broad mottle, a fine grain and the joint
+  round each slab: they give the craft its scale.
+* With **The light** at sunset, the sun is low and orange, the craft lit warm on one side and its shadow long across the
+  slabs, the sky orange low down; the sky's own light is then the greater part of what lights the ground.
+* The game's post-processing is kept, as in the game.
+
+## The light's look
+
+(Since 0.2.0.) **The light** on the mod's page, for the white studio, your picture and outdoors (the green screen keeps its
+own even light for keying, the showroom its own):
+
+* **soft**, as before: a large soft key from the front and above on one side, a fill, a light from overhead and two from
+  behind, as products are photographed;
+* **hard**: one small strong light high to the side, its shadows hard-edged, and little fill, as bright sun;
+* **low-key**: the key from the side and a little behind, no fill, two strong lights from behind drawing the outline, the
+  rest dark;
+* **sunset**: a low warm key from the side and in front, the blue of the sky from above, a little warm light from behind.
+  Outdoors, the sun itself goes low and orange.
 
 ## What was looked at first, and what was taken from where
 

@@ -47,8 +47,10 @@ the keys or dragged the mouse** in the studio.
 * **The shadow under the craft** (white studio) is worked out from the craft's colliders when the studio
   opens: parts without colliders cast none. Seen from low down, the darkest of it is under the craft, behind
   its lowest part.
-* **The showroom's reflection** is a clean mirror image: real polished floors blur it a little, more the
-  further the reflected thing is from the floor.
+* **The showroom's reflection** is blurred as a polished floor blurs it (since 0.2.0: see How it works), by a
+  blur of the reflection's own picture made smaller and larger again: soft, not the floor's fine scratches
+  drawn one by one. Its sharpness goes by how far each point of the floor is from the craft's foot, which
+  stands in for how high the reflected thing is (exact for the craft itself, near enough for the room).
 * **The game's post-processing** (TUFX) is held off in the white studio and before the green screen, so that
   the white stays white and the green one green; the showroom keeps it (glow round the lights).
 * **Launch clamps** are hidden while the studio is open, and other craft near by in flight.

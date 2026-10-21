@@ -59,3 +59,14 @@ More: [the studios](The-studios),
 [how it works](How-it-works),
 [limits](Limits),
 [building it yourself](Building).
+
+## Anything in the game, alone (2026-10-18)
+
+Asked for on 2026-10-11 ("bring any part of the game into the studio ... clouds, a planet, one specific spotlight, a tower, a
+building, anything"). The craft's studio builds a set round a craft; this does the opposite, so that it works for what no set
+can hold: the game's own cameras go on drawing, and the rest of the world is taken away from them. It was there since then for
+the development build only; it is on the mod's page now, in flight: the craft near by (each looked at with every craft and only
+the air round it) and the space centre's buildings, nearest first; **Only the air** (no ground or buildings), **Nothing solid**
+(only clouds, smoke, flames); behind it the sky, or grey, black, white or blue; the clock stopped or going; and **Everything
+back**. Tried at the launch pad: the pad's own buildings listed (the flag pole, the water tower, the launch pad, its tanks, the
+runway's sections), the launch pad alone in front of grey, lit as in the scene.
